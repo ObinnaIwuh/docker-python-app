@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 *.log
+flask-demo-v1.tar
+trivy-report.txt
